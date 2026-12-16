@@ -1,0 +1,9 @@
+Test,Description,Status
+TC01,RDF graph is not empty,PASS
+TC02,Book individual exists,PASS
+TC03,Book-author relationship exists,PASS
+TC04,Book-category relationship exists,PASS
+TC05,SPARQL retrieves all books,PASS
+TC06,Loan references book and member,PASS
+TC07,OWL inverse property is defined,PASS
+TC08,Data validation passes,PASS

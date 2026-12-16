@@ -1,0 +1,556 @@
+@prefix ns1: <https://example.org/smart-library/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+rdf:HTML a rdfs:Datatype ;
+    owl:sameAs rdf:HTML .
+
+rdf:PlainLiteral a rdfs:Datatype ;
+    owl:sameAs rdf:PlainLiteral .
+
+rdf:XMLLiteral a rdfs:Datatype ;
+    owl:sameAs rdf:XMLLiteral .
+
+rdf:langString a rdfs:Datatype ;
+    owl:sameAs rdf:langString .
+
+rdf:type owl:sameAs rdf:type .
+
+rdfs:Literal a rdfs:Datatype ;
+    owl:sameAs rdfs:Literal .
+
+rdfs:comment a owl:AnnotationProperty ;
+    owl:sameAs rdfs:comment .
+
+rdfs:domain owl:sameAs rdfs:domain .
+
+rdfs:isDefinedBy a owl:AnnotationProperty ;
+    owl:sameAs rdfs:isDefinedBy .
+
+rdfs:label a owl:AnnotationProperty ;
+    owl:sameAs rdfs:label .
+
+rdfs:range owl:sameAs rdfs:range .
+
+rdfs:seeAlso a owl:AnnotationProperty ;
+    owl:sameAs rdfs:seeAlso .
+
+rdfs:subClassOf owl:sameAs rdfs:subClassOf .
+
+rdfs:subPropertyOf owl:sameAs rdfs:subPropertyOf .
+
+xsd:NCName a rdfs:Datatype ;
+    owl:sameAs xsd:NCName .
+
+xsd:NMTOKEN a rdfs:Datatype ;
+    owl:sameAs xsd:NMTOKEN .
+
+xsd:Name a rdfs:Datatype ;
+    owl:sameAs xsd:Name .
+
+xsd:anyURI a rdfs:Datatype ;
+    owl:sameAs xsd:anyURI .
+
+xsd:base64Binary a rdfs:Datatype ;
+    owl:sameAs xsd:base64Binary .
+
+xsd:byte a rdfs:Datatype ;
+    owl:sameAs xsd:byte .
+
+xsd:dateTime a rdfs:Datatype ;
+    owl:sameAs xsd:dateTime .
+
+xsd:dateTimeStamp a rdfs:Datatype ;
+    owl:sameAs xsd:dateTimeStamp .
+
+xsd:double a rdfs:Datatype ;
+    owl:sameAs xsd:double .
+
+xsd:float a rdfs:Datatype ;
+    owl:sameAs xsd:float .
+
+xsd:hexBinary a rdfs:Datatype ;
+    owl:sameAs xsd:hexBinary .
+
+xsd:int a rdfs:Datatype ;
+    owl:sameAs xsd:int .
+
+xsd:language a rdfs:Datatype ;
+    owl:sameAs xsd:language .
+
+xsd:long a rdfs:Datatype ;
+    owl:sameAs xsd:long .
+
+xsd:negativeInteger a rdfs:Datatype ;
+    owl:sameAs xsd:negativeInteger .
+
+xsd:nonNegativeInteger a rdfs:Datatype ;
+    owl:sameAs xsd:nonNegativeInteger .
+
+xsd:nonPositiveInteger a rdfs:Datatype ;
+    owl:sameAs xsd:nonPositiveInteger .
+
+xsd:normalizedString a rdfs:Datatype ;
+    owl:sameAs xsd:normalizedString .
+
+xsd:positiveInteger a rdfs:Datatype ;
+    owl:sameAs xsd:positiveInteger .
+
+xsd:short a rdfs:Datatype ;
+    owl:sameAs xsd:short .
+
+xsd:time a rdfs:Datatype ;
+    owl:sameAs xsd:time .
+
+xsd:token a rdfs:Datatype ;
+    owl:sameAs xsd:token .
+
+xsd:unsignedByte a rdfs:Datatype ;
+    owl:sameAs xsd:unsignedByte .
+
+xsd:unsignedInt a rdfs:Datatype ;
+    owl:sameAs xsd:unsignedInt .
+
+xsd:unsignedLong a rdfs:Datatype ;
+    owl:sameAs xsd:unsignedLong .
+
+xsd:unsignedShort a rdfs:Datatype ;
+    owl:sameAs xsd:unsignedShort .
+
+owl:backwardCompatibleWith a owl:AnnotationProperty ;
+    owl:sameAs owl:backwardCompatibleWith .
+
+owl:deprecated a owl:AnnotationProperty ;
+    owl:sameAs owl:deprecated .
+
+owl:disjointWith owl:sameAs owl:disjointWith .
+
+owl:equivalentClass owl:sameAs owl:equivalentClass .
+
+owl:equivalentProperty owl:sameAs owl:equivalentProperty .
+
+owl:incompatibleWith a owl:AnnotationProperty ;
+    owl:sameAs owl:incompatibleWith .
+
+owl:inverseOf owl:sameAs owl:inverseOf .
+
+owl:priorVersion a owl:AnnotationProperty ;
+    owl:sameAs owl:priorVersion .
+
+owl:sameAs owl:sameAs owl:sameAs .
+
+owl:versionInfo a owl:AnnotationProperty ;
+    owl:sameAs owl:versionInfo .
+
+ns1:ai-foundations a owl:Thing,
+        ns1:Book ;
+    owl:sameAs ns1:ai-foundations ;
+    ns1:belongsToCategory ns1:artificial-intelligence ;
+    ns1:hasAuthor ns1:norvig ;
+    ns1:isbn "9780000000001" ;
+    ns1:publicationYear 2022 ;
+    ns1:title "Foundations of Artificial Intelligence"^^xsd:string .
+
+ns1:ai-modern-approach a owl:Thing,
+        ns1:Book ;
+    owl:sameAs ns1:ai-modern-approach ;
+    ns1:belongsToCategory ns1:artificial-intelligence ;
+    ns1:hasAuthor ns1:russell ;
+    ns1:isbn "9780134610993" ;
+    ns1:publicationYear 2021 ;
+    ns1:title "Artificial Intelligence: A Modern Approach"^^xsd:string .
+
+ns1:intro-computing a owl:Thing,
+        ns1:Book ;
+    owl:sameAs ns1:intro-computing ;
+    ns1:belongsToCategory ns1:computer-science ;
+    ns1:hasAuthor ns1:martin ;
+    ns1:isbn "9780000000002" ;
+    ns1:publicationYear 2019 ;
+    ns1:title "Introduction to Computing"^^xsd:string .
+
+ns1:austen a owl:Thing,
+        ns1:Author ;
+    owl:sameAs ns1:austen ;
+    ns1:authorName "Jane Austen" .
+
+ns1:clean-code a owl:Thing,
+        ns1:Book ;
+    owl:sameAs ns1:clean-code ;
+    ns1:belongsToCategory ns1:computer-science ;
+    ns1:hasAuthor ns1:martin ;
+    ns1:hasLoan ns1:loan-001 ;
+    ns1:isbn "9780132350884" ;
+    ns1:publicationYear 2008 ;
+    ns1:title "Clean Code"^^xsd:string .
+
+ns1:literature a owl:Thing,
+        ns1:Category ;
+    owl:sameAs ns1:literature ;
+    ns1:categoryName "Literature" .
+
+ns1:member-001 a owl:Thing,
+        ns1:LibraryMember ;
+    owl:sameAs ns1:member-001 ;
+    ns1:hasBorrower ns1:loan-001 ;
+    ns1:memberName "Ayesha Khan" .
+
+ns1:member-002 a owl:Thing,
+        ns1:LibraryMember ;
+    owl:sameAs ns1:member-002 ;
+    ns1:hasBorrower ns1:loan-002 ;
+    ns1:memberName "Ali Ahmad" .
+
+ns1:norvig a owl:Thing,
+        ns1:Author ;
+    owl:sameAs ns1:norvig ;
+    ns1:authorName "Peter Norvig" .
+
+ns1:pride-prejudice a owl:Thing,
+        ns1:Book ;
+    owl:sameAs ns1:pride-prejudice ;
+    ns1:belongsToCategory ns1:literature ;
+    ns1:hasAuthor ns1:austen ;
+    ns1:hasLoan ns1:loan-002 ;
+    ns1:isbn "9780141439518" ;
+    ns1:publicationYear 1813 ;
+    ns1:title "Pride and Prejudice"^^xsd:string .
+
+ns1:russell a owl:Thing,
+        ns1:Author ;
+    owl:sameAs ns1:russell ;
+    ns1:authorName "Stuart Russell" .
+
+false a xsd:boolean ;
+    owl:sameAs false .
+
+true a xsd:boolean ;
+    owl:sameAs true .
+
+"2026-11-20"^^xsd:date a xsd:date ;
+    owl:sameAs "2026-11-20"^^xsd:date .
+
+"2026-12-01"^^xsd:date a xsd:date ;
+    owl:sameAs "2026-12-01"^^xsd:date .
+
+1813 a xsd:decimal,
+        xsd:integer ;
+    owl:sameAs 1813 .
+
+2008 a xsd:decimal,
+        xsd:integer ;
+    owl:sameAs 2008 .
+
+2019 a xsd:decimal,
+        xsd:integer ;
+    owl:sameAs 2019 .
+
+2021 a xsd:decimal,
+        xsd:integer ;
+    owl:sameAs 2021 .
+
+2022 a xsd:decimal,
+        xsd:integer ;
+    owl:sameAs 2022 .
+
+"9780000000001" a xsd:string ;
+    owl:sameAs "9780000000001" .
+
+"9780000000002" a xsd:string ;
+    owl:sameAs "9780000000002" .
+
+"9780132350884" a xsd:string ;
+    owl:sameAs "9780132350884" .
+
+"9780134610993" a xsd:string ;
+    owl:sameAs "9780134610993" .
+
+"9780141439518" a xsd:string ;
+    owl:sameAs "9780141439518" .
+
+"Ali Ahmad" a xsd:string ;
+    owl:sameAs "Ali Ahmad" .
+
+"Artificial Intelligence" a xsd:string ;
+    owl:sameAs "Artificial Intelligence" .
+
+"Artificial Intelligence: A Modern Approach"^^xsd:string a xsd:string ;
+    owl:sameAs "Artificial Intelligence: A Modern Approach"^^xsd:string .
+
+"Ayesha Khan" a xsd:string ;
+    owl:sameAs "Ayesha Khan" .
+
+"Clean Code"^^xsd:string a xsd:string ;
+    owl:sameAs "Clean Code"^^xsd:string .
+
+"Computer Science" a xsd:string ;
+    owl:sameAs "Computer Science" .
+
+"Foundations of Artificial Intelligence"^^xsd:string a xsd:string ;
+    owl:sameAs "Foundations of Artificial Intelligence"^^xsd:string .
+
+"Introduction to Computing"^^xsd:string a xsd:string ;
+    owl:sameAs "Introduction to Computing"^^xsd:string .
+
+"Jane Austen" a xsd:string ;
+    owl:sameAs "Jane Austen" .
+
+"Literature" a xsd:string ;
+    owl:sameAs "Literature" .
+
+"Peter Norvig" a xsd:string ;
+    owl:sameAs "Peter Norvig" .
+
+"Pride and Prejudice"^^xsd:string a xsd:string ;
+    owl:sameAs "Pride and Prejudice"^^xsd:string .
+
+"Robert C. Martin" a xsd:string ;
+    owl:sameAs "Robert C. Martin" .
+
+"Stuart Russell" a xsd:string ;
+    owl:sameAs "Stuart Russell" .
+
+owl:Nothing a owl:Class ;
+    rdfs:subClassOf owl:Nothing,
+        owl:Thing,
+        ns1:Author,
+        ns1:Book,
+        ns1:Category,
+        ns1:LibraryMember,
+        ns1:Loan ;
+    owl:equivalentClass owl:Nothing ;
+    owl:sameAs owl:Nothing .
+
+ns1:artificial-intelligence a owl:Thing,
+        ns1:Category ;
+    owl:sameAs ns1:artificial-intelligence ;
+    ns1:categoryName "Artificial Intelligence" .
+
+ns1:authorName a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:domain owl:Thing,
+        ns1:Author ;
+    rdfs:range xsd:string ;
+    rdfs:subPropertyOf ns1:authorName ;
+    owl:equivalentProperty ns1:authorName ;
+    owl:sameAs ns1:authorName .
+
+ns1:belongsToCategory a owl:ObjectProperty ;
+    rdfs:domain owl:Thing,
+        ns1:Book ;
+    rdfs:range owl:Thing,
+        ns1:Category ;
+    rdfs:subPropertyOf ns1:belongsToCategory ;
+    owl:equivalentProperty ns1:belongsToCategory ;
+    owl:sameAs ns1:belongsToCategory .
+
+ns1:borrowedBy a owl:ObjectProperty ;
+    rdfs:domain owl:Thing,
+        ns1:Loan ;
+    rdfs:range owl:Thing,
+        ns1:LibraryMember ;
+    rdfs:subPropertyOf ns1:borrowedBy ;
+    owl:equivalentProperty ns1:borrowedBy ;
+    owl:inverseOf ns1:hasBorrower ;
+    owl:sameAs ns1:borrowedBy .
+
+ns1:categoryName a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:domain owl:Thing,
+        ns1:Category ;
+    rdfs:range xsd:string ;
+    rdfs:subPropertyOf ns1:categoryName ;
+    owl:equivalentProperty ns1:categoryName ;
+    owl:sameAs ns1:categoryName .
+
+ns1:computer-science a owl:Thing,
+        ns1:Category ;
+    owl:sameAs ns1:computer-science ;
+    ns1:categoryName "Computer Science" .
+
+ns1:hasAuthor a owl:ObjectProperty ;
+    rdfs:domain owl:Thing,
+        ns1:Book ;
+    rdfs:range owl:Thing,
+        ns1:Author ;
+    rdfs:subPropertyOf ns1:hasAuthor ;
+    owl:equivalentProperty ns1:hasAuthor ;
+    owl:sameAs ns1:hasAuthor .
+
+ns1:hasLoan a owl:ObjectProperty ;
+    rdfs:domain owl:Thing,
+        ns1:Book ;
+    rdfs:range owl:Thing,
+        ns1:Loan ;
+    rdfs:subPropertyOf ns1:hasLoan ;
+    owl:equivalentProperty ns1:hasLoan ;
+    owl:inverseOf ns1:loanedBook ;
+    owl:sameAs ns1:hasLoan .
+
+ns1:isbn a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:domain owl:Thing,
+        ns1:Book ;
+    rdfs:range xsd:string ;
+    rdfs:subPropertyOf ns1:isbn ;
+    owl:equivalentProperty ns1:isbn ;
+    owl:sameAs ns1:isbn .
+
+ns1:loan-001 a owl:Thing,
+        ns1:Loan ;
+    owl:sameAs ns1:loan-001 ;
+    ns1:borrowedBy ns1:member-001 ;
+    ns1:loanDate "2026-12-01"^^xsd:date ;
+    ns1:loanedBook ns1:clean-code ;
+    ns1:returned false .
+
+ns1:loan-002 a owl:Thing,
+        ns1:Loan ;
+    owl:sameAs ns1:loan-002 ;
+    ns1:borrowedBy ns1:member-002 ;
+    ns1:loanDate "2026-11-20"^^xsd:date ;
+    ns1:loanedBook ns1:pride-prejudice ;
+    ns1:returned true .
+
+ns1:loanDate a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:domain owl:Thing,
+        ns1:Loan ;
+    rdfs:range xsd:date ;
+    rdfs:subPropertyOf ns1:loanDate ;
+    owl:equivalentProperty ns1:loanDate ;
+    owl:sameAs ns1:loanDate .
+
+ns1:martin a owl:Thing,
+        ns1:Author ;
+    owl:sameAs ns1:martin ;
+    ns1:authorName "Robert C. Martin" .
+
+ns1:memberName a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:domain owl:Thing,
+        ns1:LibraryMember ;
+    rdfs:range xsd:string ;
+    rdfs:subPropertyOf ns1:memberName ;
+    owl:equivalentProperty ns1:memberName ;
+    owl:sameAs ns1:memberName .
+
+ns1:publicationYear a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:domain owl:Thing,
+        ns1:Book ;
+    rdfs:range xsd:integer ;
+    rdfs:subPropertyOf ns1:publicationYear ;
+    owl:equivalentProperty ns1:publicationYear ;
+    owl:sameAs ns1:publicationYear .
+
+ns1:returned a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:domain owl:Thing,
+        ns1:Loan ;
+    rdfs:range xsd:boolean ;
+    rdfs:subPropertyOf ns1:returned ;
+    owl:equivalentProperty ns1:returned ;
+    owl:sameAs ns1:returned .
+
+ns1:title a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:domain owl:Thing,
+        ns1:Book ;
+    rdfs:range xsd:string ;
+    rdfs:subPropertyOf ns1:title ;
+    owl:equivalentProperty ns1:title ;
+    owl:sameAs ns1:title .
+
+xsd:boolean a rdfs:Datatype ;
+    owl:disjointWith xsd:decimal,
+        xsd:string ;
+    owl:sameAs xsd:boolean .
+
+xsd:date a rdfs:Datatype ;
+    owl:sameAs xsd:date .
+
+ns1:hasBorrower a owl:ObjectProperty ;
+    rdfs:domain owl:Thing,
+        ns1:LibraryMember ;
+    rdfs:range owl:Thing,
+        ns1:Loan ;
+    rdfs:subPropertyOf ns1:hasBorrower ;
+    owl:equivalentProperty ns1:hasBorrower ;
+    owl:sameAs ns1:hasBorrower .
+
+ns1:loanedBook a owl:ObjectProperty ;
+    rdfs:domain owl:Thing,
+        ns1:Loan ;
+    rdfs:range owl:Thing,
+        ns1:Book ;
+    rdfs:subPropertyOf ns1:loanedBook ;
+    owl:equivalentProperty ns1:loanedBook ;
+    owl:sameAs ns1:loanedBook .
+
+xsd:decimal a rdfs:Datatype ;
+    owl:disjointWith xsd:string ;
+    owl:sameAs xsd:decimal .
+
+xsd:integer a rdfs:Datatype ;
+    owl:sameAs xsd:integer .
+
+owl:ObjectProperty owl:sameAs owl:ObjectProperty .
+
+owl:Class owl:sameAs owl:Class .
+
+owl:DatatypeProperty owl:sameAs owl:DatatypeProperty .
+
+owl:FunctionalProperty owl:sameAs owl:FunctionalProperty .
+
+owl:AnnotationProperty owl:sameAs owl:AnnotationProperty .
+
+ns1:Author a owl:Class ;
+    rdfs:subClassOf owl:Thing,
+        ns1:Author ;
+    owl:disjointWith ns1:Category,
+        ns1:LibraryMember ;
+    owl:equivalentClass ns1:Author ;
+    owl:sameAs ns1:Author .
+
+ns1:Category a owl:Class ;
+    rdfs:subClassOf owl:Thing,
+        ns1:Category ;
+    owl:disjointWith ns1:LibraryMember ;
+    owl:equivalentClass ns1:Category ;
+    owl:sameAs ns1:Category .
+
+ns1:LibraryMember a owl:Class ;
+    rdfs:subClassOf owl:Thing,
+        ns1:LibraryMember ;
+    owl:equivalentClass ns1:LibraryMember ;
+    owl:sameAs ns1:LibraryMember .
+
+ns1:Loan a owl:Class ;
+    rdfs:subClassOf owl:Thing,
+        ns1:Loan ;
+    owl:equivalentClass ns1:Loan ;
+    owl:sameAs ns1:Loan .
+
+ns1:Book a owl:Class ;
+    rdfs:subClassOf owl:Thing,
+        ns1:Book ;
+    owl:disjointWith ns1:Author,
+        ns1:Category,
+        ns1:LibraryMember,
+        ns1:Loan ;
+    owl:equivalentClass ns1:Book ;
+    owl:sameAs ns1:Book .
+
+xsd:string a rdfs:Datatype ;
+    owl:sameAs xsd:string .
+
+rdfs:Datatype owl:sameAs rdfs:Datatype .
+
+owl:Thing a owl:Class ;
+    rdfs:subClassOf owl:Thing ;
+    owl:equivalentClass owl:Thing ;
+    owl:sameAs owl:Thing .
+

@@ -1,0 +1,166 @@
+@prefix lib: <https://example.org/smart-library/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+lib:ai-foundations a lib:Book ;
+    lib:belongsToCategory lib:artificial-intelligence ;
+    lib:hasAuthor lib:norvig ;
+    lib:isbn "9780000000001" ;
+    lib:publicationYear 2022 ;
+    lib:title "Foundations of Artificial Intelligence"^^xsd:string .
+
+lib:ai-modern-approach a lib:Book ;
+    lib:belongsToCategory lib:artificial-intelligence ;
+    lib:hasAuthor lib:russell ;
+    lib:isbn "9780134610993" ;
+    lib:publicationYear 2021 ;
+    lib:title "Artificial Intelligence: A Modern Approach"^^xsd:string .
+
+lib:authorName a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:domain lib:Author ;
+    rdfs:range xsd:string .
+
+lib:belongsToCategory a owl:ObjectProperty ;
+    rdfs:domain lib:Book ;
+    rdfs:range lib:Category .
+
+lib:borrowedBy a owl:ObjectProperty ;
+    rdfs:domain lib:Loan ;
+    rdfs:range lib:LibraryMember ;
+    owl:inverseOf lib:hasBorrower .
+
+lib:categoryName a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:domain lib:Category ;
+    rdfs:range xsd:string .
+
+lib:hasAuthor a owl:ObjectProperty ;
+    rdfs:domain lib:Book ;
+    rdfs:range lib:Author .
+
+lib:hasLoan a owl:ObjectProperty ;
+    rdfs:domain lib:Book ;
+    rdfs:range lib:Loan ;
+    owl:inverseOf lib:loanedBook .
+
+lib:intro-computing a lib:Book ;
+    lib:belongsToCategory lib:computer-science ;
+    lib:hasAuthor lib:martin ;
+    lib:isbn "9780000000002" ;
+    lib:publicationYear 2019 ;
+    lib:title "Introduction to Computing"^^xsd:string .
+
+lib:isbn a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:domain lib:Book ;
+    rdfs:range xsd:string .
+
+lib:loanDate a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:domain lib:Loan ;
+    rdfs:range xsd:date .
+
+lib:memberName a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:domain lib:LibraryMember ;
+    rdfs:range xsd:string .
+
+lib:publicationYear a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:domain lib:Book ;
+    rdfs:range xsd:integer .
+
+lib:returned a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:domain lib:Loan ;
+    rdfs:range xsd:boolean .
+
+lib:title a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:domain lib:Book ;
+    rdfs:range xsd:string .
+
+lib:austen a lib:Author ;
+    lib:authorName "Jane Austen" .
+
+lib:clean-code a lib:Book ;
+    lib:belongsToCategory lib:computer-science ;
+    lib:hasAuthor lib:martin ;
+    lib:hasLoan lib:loan-001 ;
+    lib:isbn "9780132350884" ;
+    lib:publicationYear 2008 ;
+    lib:title "Clean Code"^^xsd:string .
+
+lib:hasBorrower a owl:ObjectProperty ;
+    rdfs:domain lib:LibraryMember ;
+    rdfs:range lib:Loan .
+
+lib:literature a lib:Category ;
+    lib:categoryName "Literature" .
+
+lib:loanedBook a owl:ObjectProperty ;
+    rdfs:domain lib:Loan ;
+    rdfs:range lib:Book .
+
+lib:member-001 a lib:LibraryMember ;
+    lib:hasBorrower lib:loan-001 ;
+    lib:memberName "Ayesha Khan" .
+
+lib:member-002 a lib:LibraryMember ;
+    lib:hasBorrower lib:loan-002 ;
+    lib:memberName "Ali Ahmad" .
+
+lib:norvig a lib:Author ;
+    lib:authorName "Peter Norvig" .
+
+lib:pride-prejudice a lib:Book ;
+    lib:belongsToCategory lib:literature ;
+    lib:hasAuthor lib:austen ;
+    lib:hasLoan lib:loan-002 ;
+    lib:isbn "9780141439518" ;
+    lib:publicationYear 1813 ;
+    lib:title "Pride and Prejudice"^^xsd:string .
+
+lib:russell a lib:Author ;
+    lib:authorName "Stuart Russell" .
+
+lib:artificial-intelligence a lib:Category ;
+    lib:categoryName "Artificial Intelligence" .
+
+lib:computer-science a lib:Category ;
+    lib:categoryName "Computer Science" .
+
+lib:loan-001 a lib:Loan ;
+    lib:borrowedBy lib:member-001 ;
+    lib:loanDate "2026-12-01"^^xsd:date ;
+    lib:loanedBook lib:clean-code ;
+    lib:returned false .
+
+lib:loan-002 a lib:Loan ;
+    lib:borrowedBy lib:member-002 ;
+    lib:loanDate "2026-11-20"^^xsd:date ;
+    lib:loanedBook lib:pride-prejudice ;
+    lib:returned true .
+
+lib:martin a lib:Author ;
+    lib:authorName "Robert C. Martin" .
+
+lib:Author a owl:Class ;
+    owl:disjointWith lib:Category,
+        lib:LibraryMember .
+
+lib:Category a owl:Class ;
+    owl:disjointWith lib:LibraryMember .
+
+lib:LibraryMember a owl:Class .
+
+lib:Loan a owl:Class .
+
+lib:Book a owl:Class ;
+    owl:disjointWith lib:Author,
+        lib:Category,
+        lib:LibraryMember,
+        lib:Loan .
+
